@@ -1,0 +1,202 @@
+<style>
+.lx-highlight { position: relative; border-radius:3px; padding:1px 2px;}
+.lx-highlight .lx-tooltip {
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity 0.2s ease-in-out;
+  background: #333;
+  color: #fff;
+  text-align: left;
+  border-radius: 4px;
+  padding: 6px 8px;
+  position: absolute;
+  z-index: 1000;
+  bottom: 125%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 12px;
+  max-width: 240px;
+  white-space: normal;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+.lx-highlight:hover .lx-tooltip { visibility: visible; opacity:1; }
+.lx-animated-wrapper { max-width: 100%; font-family: Arial, sans-serif; }
+.lx-controls {
+  background: #fafafa; border: 1px solid #90caf9; border-radius: 8px;
+  padding: 12px; margin-bottom: 16px;
+}
+.lx-button-row {
+  display: flex; justify-content: center; gap: 8px; margin-bottom: 12px;
+}
+.lx-control-btn {
+  background: #4285f4; color: white; border: none; border-radius: 4px;
+  padding: 8px 16px; cursor: pointer; font-size: 13px; font-weight: 500;
+  transition: background-color 0.2s;
+}
+.lx-control-btn:hover { background: #3367d6; }
+.lx-progress-container {
+  margin-bottom: 8px;
+}
+.lx-progress-slider {
+  width: 100%; margin: 0; appearance: none; height: 6px;
+  background: #ddd; border-radius: 3px; outline: none;
+}
+.lx-progress-slider::-webkit-slider-thumb {
+  appearance: none; width: 18px; height: 18px; background: #4285f4;
+  border-radius: 50%; cursor: pointer;
+}
+.lx-progress-slider::-moz-range-thumb {
+  width: 18px; height: 18px; background: #4285f4; border-radius: 50%;
+  cursor: pointer; border: none;
+}
+.lx-status-text {
+  text-align: center; font-size: 12px; color: #666; margin-top: 4px;
+}
+.lx-text-window {
+  font-family: monospace; white-space: pre-wrap; border: 1px solid #90caf9;
+  padding: 12px; max-height: 260px; overflow-y: auto; margin-bottom: 12px;
+  line-height: 1.6;
+}
+.lx-attributes-panel {
+  background: #fafafa; border: 1px solid #90caf9; border-radius: 6px;
+  padding: 8px 10px; margin-top: 8px; font-size: 13px;
+}
+.lx-current-highlight {
+  border-bottom: 4px solid #ff4444;
+  font-weight: bold;
+  animation: lx-pulse 1s ease-in-out;
+}
+@keyframes lx-pulse {
+  0% { text-decoration-color: #ff4444; }
+  50% { text-decoration-color: #ff0000; }
+  100% { text-decoration-color: #ff4444; }
+}
+.lx-legend {
+  font-size: 12px; margin-bottom: 8px;
+  padding-bottom: 8px; border-bottom: 1px solid #e0e0e0;
+}
+.lx-label {
+  display: inline-block;
+  padding: 2px 4px;
+  border-radius: 3px;
+  margin-right: 4px;
+  color: #000;
+}
+.lx-attr-key {
+  font-weight: 600;
+  color: #1565c0;
+  letter-spacing: 0.3px;
+}
+.lx-attr-value {
+  font-weight: 400;
+  opacity: 0.85;
+  letter-spacing: 0.2px;
+}
+
+/* Add optimizations with larger fonts and better readability for GIFs */
+.lx-gif-optimized .lx-text-window { font-size: 16px; line-height: 1.8; }
+.lx-gif-optimized .lx-attributes-panel { font-size: 15px; }
+.lx-gif-optimized .lx-current-highlight { text-decoration-thickness: 4px; }
+</style>
+    <div class="lx-animated-wrapper lx-gif-optimized">
+      <div class="lx-attributes-panel">
+        <div class="lx-legend">Highlights Legend: <span class="lx-label" style="background-color:#D2E3FC;">entity</span> <span class="lx-label" style="background-color:#C8E6C9;">relationship</span></div>
+        <div id="attributesContainer"></div>
+      </div>
+      <div class="lx-text-window" id="textWindow">
+        Query: <span class="lx-highlight lx-current-highlight" data-idx="0" style="background-color:#C8E6C9;">US <span class="lx-highlight" data-idx="1" style="background-color:#D2E3FC;">electric vehicle sector</span> sentiment analysis</span>
+Title: Evaluating <span class="lx-highlight" data-idx="2" style="background-color:#D2E3FC;">electric vehicle market growth</span> <span class="lx-highlight" data-idx="3" style="background-color:#C8E6C9;">across <span class="lx-highlight" data-idx="4" style="background-color:#D2E3FC;">U.S. cities</span></span> ...
+Link: https://theicct.org/publication/evaluating-electric-vehicle-market-growth-across-u-s-cities/
+Snippet: Sep 14, 2021 ... This study, an update of our previous analysis of <span class="lx-highlight" data-idx="5" style="background-color:#D2E3FC;"><span class="lx-highlight" data-idx="6" style="background-color:#D2E3FC;">state, local, and utility company actions to promote electric vehicles</span></span>, shows the states and ...
+
+Full Content:
+Briefing										
+September 14, 2021 | 										By: Anh Bui, Peter Slowik, Nic Lutsey
+
+
+Download
+
+The electric vehicle market in the United States has grown from a few thousand vehicles in 2010 to more than 315,000 vehicles sold annually from 2018 to 2020. In 2020, the <span class="lx-highlight" data-idx="7" style="background-color:#D2E3FC;">electric share of new vehicle sales</span> was approximately 2.4%, <span class="lx-highlight" data-idx="8" style="background-color:#C8E6C9;">an increase from about 2% in 2019</span>. This study, an update of our previous analysis of state, local, and utility company actions to promote electric vehicles, <span class="lx-highlight" data-idx="9" style="background-color:#C8E6C9;"><span class="lx-highlight" data-idx="10" style="background-color:#C8E6C9;">shows the states and cities with the greatest <span class="lx-highlight" data-idx="11" style="background-color:#D2E3FC;">electric vehicle market success</span> <span class="lx-highlight" data-idx="12" style="background-color:#C8E6C9;">continue to have the strongest and most comprehensive policy supports</span></span></span>.
+The analysis finds that <span class="lx-highlight" data-idx="13" style="background-color:#D2E3FC;"><span class="lx-highlight" data-idx="14" style="background-color:#D2E3FC;">regulations that require greater electric vehicle model availability</span></span> are <span class="lx-highlight" data-idx="15" style="background-color:#C8E6C9;"><span class="lx-highlight" data-idx="16" style="background-color:#C8E6C9;">essential to market growth</span></span>. <span class="lx-highlight" data-idx="17" style="background-color:#C8E6C9;">States with zero-emission</span>
+      </div>
+      <div class="lx-controls">
+        <div class="lx-button-row">
+          <button class="lx-control-btn" onclick="playPause()">▶️ Play</button>
+          <button class="lx-control-btn" onclick="prevExtraction()">⏮ Previous</button>
+          <button class="lx-control-btn" onclick="nextExtraction()">⏭ Next</button>
+        </div>
+        <div class="lx-progress-container">
+          <input type="range" id="progressSlider" class="lx-progress-slider"
+                 min="0" max="17" value="0"
+                 onchange="jumpToExtraction(this.value)">
+        </div>
+        <div class="lx-status-text">
+          Entity <span id="entityInfo">1/18</span> |
+          Pos <span id="posInfo">[10-33]</span>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      (function() {
+        const extractions = [{"index": 0, "class": "relationship", "text": "US electric vehicle sector sentiment analysis", "color": "#C8E6C9", "startPos": 7, "endPos": 52, "beforeText": "Query: ", "extractionText": "US electric vehicle sector sentiment analysis", "afterText": "\nTitle: Evaluating electric vehicle market growth across U.S. cities ...\nLink: https://theicct.org/publication/evaluating-electric-vehicle-market-grow", "attributesHtml": "<div><strong>class:</strong> relationship</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">subject</span>: <span class=\"lx-attr-value\">US electric vehicle sector</span>, <span class=\"lx-attr-key\">subject_type</span>: <span class=\"lx-attr-value\">sector</span>, <span class=\"lx-attr-key\">relation</span>: <span class=\"lx-attr-value\">analyzed_by</span>, <span class=\"lx-attr-key\">object</span>: <span class=\"lx-attr-value\">sentiment analysis</span>, <span class=\"lx-attr-key\">object_type</span>: <span class=\"lx-attr-value\">study</span>}</div>"}, {"index": 1, "class": "entity", "text": "electric vehicle sector", "color": "#D2E3FC", "startPos": 10, "endPos": 33, "beforeText": "Query: US ", "extractionText": "electric vehicle sector", "afterText": " sentiment analysis\nTitle: Evaluating electric vehicle market growth across U.S. cities ...\nLink: https://theicct.org/publication/evaluating-electric-", "attributesHtml": "<div><strong>class:</strong> entity</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">entity_type</span>: <span class=\"lx-attr-value\">sector</span>}</div>"}, {"index": 2, "class": "entity", "text": "electric vehicle market growth", "color": "#D2E3FC", "startPos": 71, "endPos": 101, "beforeText": "Query: US electric vehicle sector sentiment analysis\nTitle: Evaluating ", "extractionText": "electric vehicle market growth", "afterText": " across U.S. cities ...\nLink: https://theicct.org/publication/evaluating-electric-vehicle-market-growth-across-u-s-cities/\nSnippet: Sep 14, 2021 ... T", "attributesHtml": "<div><strong>class:</strong> entity</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">entity_type</span>: <span class=\"lx-attr-value\">metric</span>}</div>"}, {"index": 3, "class": "relationship", "text": "across U.S. cities", "color": "#C8E6C9", "startPos": 102, "endPos": 120, "beforeText": "Query: US electric vehicle sector sentiment analysis\nTitle: Evaluating electric vehicle market growth ", "extractionText": "across U.S. cities", "afterText": " ...\nLink: https://theicct.org/publication/evaluating-electric-vehicle-market-growth-across-u-s-cities/\nSnippet: Sep 14, 2021 ... This study, an updat", "attributesHtml": "<div><strong>class:</strong> relationship</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">subject</span>: <span class=\"lx-attr-value\">electric vehicle market growth</span>, <span class=\"lx-attr-key\">subject_type</span>: <span class=\"lx-attr-value\">metric</span>, <span class=\"lx-attr-key\">relation</span>: <span class=\"lx-attr-value\">operates_in</span>, <span class=\"lx-attr-key\">object</span>: <span class=\"lx-attr-value\">U.S. cities</span>, <span class=\"lx-attr-key\">object_type</span>: <span class=\"lx-attr-value\">location</span>}</div>"}, {"index": 4, "class": "entity", "text": "U.S. cities", "color": "#D2E3FC", "startPos": 109, "endPos": 120, "beforeText": "Query: US electric vehicle sector sentiment analysis\nTitle: Evaluating electric vehicle market growth across ", "extractionText": "U.S. cities", "afterText": " ...\nLink: https://theicct.org/publication/evaluating-electric-vehicle-market-growth-across-u-s-cities/\nSnippet: Sep 14, 2021 ... This study, an updat", "attributesHtml": "<div><strong>class:</strong> entity</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">entity_type</span>: <span class=\"lx-attr-value\">location</span>}</div>"}, {"index": 5, "class": "entity", "text": "state, local, and utility company actions to promote electric vehicles", "color": "#D2E3FC", "startPos": 300, "endPos": 370, "beforeText": "/publication/evaluating-electric-vehicle-market-growth-across-u-s-cities/\nSnippet: Sep 14, 2021 ... This study, an update of our previous analysis of ", "extractionText": "state, local, and utility company actions to promote electric vehicles", "afterText": ", shows the states and\u00a0...\n\nFull Content:\nBriefing\t\t\t\t\t\t\t\t\t\t\nSeptember 14, 2021 | \t\t\t\t\t\t\t\t\t\tBy: Anh Bui, Peter Slowik, Nic Lutsey\n\n\nDownload\n\nThe elec", "attributesHtml": "<div><strong>class:</strong> entity</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">entity_type</span>: <span class=\"lx-attr-value\">policy</span>}</div>"}, {"index": 6, "class": "entity", "text": "state, local, and utility company actions to promote electric vehicles", "color": "#D2E3FC", "startPos": 300, "endPos": 370, "beforeText": "/publication/evaluating-electric-vehicle-market-growth-across-u-s-cities/\nSnippet: Sep 14, 2021 ... This study, an update of our previous analysis of ", "extractionText": "state, local, and utility company actions to promote electric vehicles", "afterText": ", shows the states and\u00a0...\n\nFull Content:\nBriefing\t\t\t\t\t\t\t\t\t\t\nSeptember 14, 2021 | \t\t\t\t\t\t\t\t\t\tBy: Anh Bui, Peter Slowik, Nic Lutsey\n\n\nDownload\n\nThe elec", "attributesHtml": "<div><strong>class:</strong> entity</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">entity_type</span>: <span class=\"lx-attr-value\">policy</span>}</div>"}, {"index": 7, "class": "entity", "text": "electric share of new vehicle sales", "color": "#D2E3FC", "startPos": 684, "endPos": 719, "beforeText": "arket in the United States has grown from a few thousand vehicles in 2010 to more than 315,000 vehicles sold annually from 2018 to 2020. In 2020, the ", "extractionText": "electric share of new vehicle sales", "afterText": " was approximately 2.4%, an increase from about 2% in 2019. This study, an update of our previous analysis of state, local, and utility company action", "attributesHtml": "<div><strong>class:</strong> entity</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">entity_type</span>: <span class=\"lx-attr-value\">metric</span>}</div>"}, {"index": 8, "class": "relationship", "text": "an increase from about 2% in 2019", "color": "#C8E6C9", "startPos": 744, "endPos": 777, "beforeText": "icles in 2010 to more than 315,000 vehicles sold annually from 2018 to 2020. In 2020, the electric share of new vehicle sales was approximately 2.4%, ", "extractionText": "an increase from about 2% in 2019", "afterText": ". This study, an update of our previous analysis of state, local, and utility company actions to promote electric vehicles, shows the states and citie", "attributesHtml": "<div><strong>class:</strong> relationship</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">subject</span>: <span class=\"lx-attr-value\">electric share of new vehicle sales</span>, <span class=\"lx-attr-key\">subject_type</span>: <span class=\"lx-attr-value\">metric</span>, <span class=\"lx-attr-key\">relation</span>: <span class=\"lx-attr-value\">increased_by</span>, <span class=\"lx-attr-key\">object</span>: <span class=\"lx-attr-value\">2%</span>, <span class=\"lx-attr-key\">object_type</span>: <span class=\"lx-attr-value\">percentage</span>}</div>"}, {"index": 9, "class": "relationship", "text": "shows the states and cities with the greatest electric vehicle market success continue to have the strongest and most comprehensive policy supports", "color": "#C8E6C9", "startPos": 901, "endPos": 1048, "beforeText": "ease from about 2% in 2019. This study, an update of our previous analysis of state, local, and utility company actions to promote electric vehicles, ", "extractionText": "shows the states and cities with the greatest electric vehicle market success continue to have the strongest and most comprehensive policy supports", "afterText": ".\nThe analysis finds that regulations that require greater electric vehicle model availability are essential to market growth. States with zero-emissi", "attributesHtml": "<div><strong>class:</strong> relationship</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">subject</span>: <span class=\"lx-attr-value\">state, local, and utility company actions to promote electric vehicles</span>, <span class=\"lx-attr-key\">subject_type</span>: <span class=\"lx-attr-value\">policy</span>, <span class=\"lx-attr-key\">relation</span>: <span class=\"lx-attr-value\">correlates_with</span>, <span class=\"lx-attr-key\">object</span>: <span class=\"lx-attr-value\">electric vehicle market success</span>, <span class=\"lx-attr-key\">object_type</span>: <span class=\"lx-attr-value\">metric</span>}</div>"}, {"index": 10, "class": "relationship", "text": "shows the states and cities with the greatest electric vehicle market success continue to have the strongest and most comprehensive policy supports", "color": "#C8E6C9", "startPos": 901, "endPos": 1048, "beforeText": "ease from about 2% in 2019. This study, an update of our previous analysis of state, local, and utility company actions to promote electric vehicles, ", "extractionText": "shows the states and cities with the greatest electric vehicle market success continue to have the strongest and most comprehensive policy supports", "afterText": ".\nThe analysis finds that regulations that require greater electric vehicle model availability are essential to market growth. States with zero-emissi", "attributesHtml": "<div><strong>class:</strong> relationship</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">subject</span>: <span class=\"lx-attr-value\">state, local, and utility company actions to promote electric vehicles</span>, <span class=\"lx-attr-key\">subject_type</span>: <span class=\"lx-attr-value\">policy</span>, <span class=\"lx-attr-key\">relation</span>: <span class=\"lx-attr-value\">correlates_with</span>, <span class=\"lx-attr-key\">object</span>: <span class=\"lx-attr-value\">electric vehicle market success</span>, <span class=\"lx-attr-key\">object_type</span>: <span class=\"lx-attr-value\">metric</span>}</div>"}, {"index": 11, "class": "entity", "text": "electric vehicle market success", "color": "#D2E3FC", "startPos": 947, "endPos": 978, "beforeText": "ate of our previous analysis of state, local, and utility company actions to promote electric vehicles, shows the states and cities with the greatest ", "extractionText": "electric vehicle market success", "afterText": " continue to have the strongest and most comprehensive policy supports.\nThe analysis finds that regulations that require greater electric vehicle mode", "attributesHtml": "<div><strong>class:</strong> entity</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">entity_type</span>: <span class=\"lx-attr-value\">metric</span>}</div>"}, {"index": 12, "class": "relationship", "text": "continue to have the strongest and most comprehensive policy supports", "color": "#C8E6C9", "startPos": 979, "endPos": 1048, "beforeText": "state, local, and utility company actions to promote electric vehicles, shows the states and cities with the greatest electric vehicle market success ", "extractionText": "continue to have the strongest and most comprehensive policy supports", "afterText": ".\nThe analysis finds that regulations that require greater electric vehicle model availability are essential to market growth. States with zero-emissi", "attributesHtml": "<div><strong>class:</strong> relationship</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">subject</span>: <span class=\"lx-attr-value\">electric vehicle market success</span>, <span class=\"lx-attr-key\">subject_type</span>: <span class=\"lx-attr-value\">metric</span>, <span class=\"lx-attr-key\">relation</span>: <span class=\"lx-attr-value\">supported_by</span>, <span class=\"lx-attr-key\">object</span>: <span class=\"lx-attr-value\">policy supports</span>, <span class=\"lx-attr-key\">object_type</span>: <span class=\"lx-attr-value\">policy</span>}</div>"}, {"index": 13, "class": "entity", "text": "regulations that require greater electric vehicle model availability", "color": "#D2E3FC", "startPos": 1074, "endPos": 1142, "beforeText": "ties with the greatest electric vehicle market success continue to have the strongest and most comprehensive policy supports.\nThe analysis finds that ", "extractionText": "regulations that require greater electric vehicle model availability", "afterText": " are essential to market growth. States with zero-emission", "attributesHtml": "<div><strong>class:</strong> entity</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">entity_type</span>: <span class=\"lx-attr-value\">policy</span>}</div>"}, {"index": 14, "class": "entity", "text": "regulations that require greater electric vehicle model availability", "color": "#D2E3FC", "startPos": 1074, "endPos": 1142, "beforeText": "ties with the greatest electric vehicle market success continue to have the strongest and most comprehensive policy supports.\nThe analysis finds that ", "extractionText": "regulations that require greater electric vehicle model availability", "afterText": " are essential to market growth. States with zero-emission", "attributesHtml": "<div><strong>class:</strong> entity</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">entity_type</span>: <span class=\"lx-attr-value\">policy</span>}</div>"}, {"index": 15, "class": "relationship", "text": "essential to market growth", "color": "#C8E6C9", "startPos": 1147, "endPos": 1173, "beforeText": "he strongest and most comprehensive policy supports.\nThe analysis finds that regulations that require greater electric vehicle model availability are ", "extractionText": "essential to market growth", "afterText": ". States with zero-emission", "attributesHtml": "<div><strong>class:</strong> relationship</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">subject</span>: <span class=\"lx-attr-value\">regulations that require greater electric vehicle model availability</span>, <span class=\"lx-attr-key\">subject_type</span>: <span class=\"lx-attr-value\">policy</span>, <span class=\"lx-attr-key\">relation</span>: <span class=\"lx-attr-value\">necessary_for</span>, <span class=\"lx-attr-key\">object</span>: <span class=\"lx-attr-value\">market growth</span>, <span class=\"lx-attr-key\">object_type</span>: <span class=\"lx-attr-value\">metric</span>}</div>"}, {"index": 16, "class": "relationship", "text": "essential to market growth", "color": "#C8E6C9", "startPos": 1147, "endPos": 1173, "beforeText": "he strongest and most comprehensive policy supports.\nThe analysis finds that regulations that require greater electric vehicle model availability are ", "extractionText": "essential to market growth", "afterText": ". States with zero-emission", "attributesHtml": "<div><strong>class:</strong> relationship</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">subject</span>: <span class=\"lx-attr-value\">regulations that require greater electric vehicle model availability</span>, <span class=\"lx-attr-key\">subject_type</span>: <span class=\"lx-attr-value\">policy</span>, <span class=\"lx-attr-key\">relation</span>: <span class=\"lx-attr-value\">necessary_for</span>, <span class=\"lx-attr-key\">object</span>: <span class=\"lx-attr-value\">market growth</span>, <span class=\"lx-attr-key\">object_type</span>: <span class=\"lx-attr-value\">metric</span>}</div>"}, {"index": 17, "class": "relationship", "text": "States with zero-emission vehicle (ZEV) regulations had a combined new electric vehicle share of 5%", "color": "#C8E6C9", "startPos": 1175, "endPos": 1200, "beforeText": "hensive policy supports.\nThe analysis finds that regulations that require greater electric vehicle model availability are essential to market growth. ", "extractionText": "States with zero-emission", "afterText": "", "attributesHtml": "<div><strong>class:</strong> relationship</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">subject</span>: <span class=\"lx-attr-value\">zero-emission vehicle (ZEV) regulations</span>, <span class=\"lx-attr-key\">subject_type</span>: <span class=\"lx-attr-value\">policy</span>, <span class=\"lx-attr-key\">relation</span>: <span class=\"lx-attr-value\">correlates_with</span>, <span class=\"lx-attr-key\">object</span>: <span class=\"lx-attr-value\">electric vehicle market share</span>, <span class=\"lx-attr-key\">object_type</span>: <span class=\"lx-attr-value\">metric</span>}</div>"}];
+        let currentIndex = 0;
+        let isPlaying = false;
+        let animationInterval = null;
+        let animationSpeed = 1.0;
+
+        function updateDisplay() {
+          const extraction = extractions[currentIndex];
+          if (!extraction) return;
+
+          document.getElementById('attributesContainer').innerHTML = extraction.attributesHtml;
+          document.getElementById('entityInfo').textContent = (currentIndex + 1) + '/' + extractions.length;
+          document.getElementById('posInfo').textContent = '[' + extraction.startPos + '-' + extraction.endPos + ']';
+          document.getElementById('progressSlider').value = currentIndex;
+
+          const playBtn = document.querySelector('.lx-control-btn');
+          if (playBtn) playBtn.textContent = isPlaying ? '⏸ Pause' : '▶️ Play';
+
+          const prevHighlight = document.querySelector('.lx-text-window .lx-current-highlight');
+          if (prevHighlight) prevHighlight.classList.remove('lx-current-highlight');
+          const currentSpan = document.querySelector('.lx-text-window span[data-idx="' + currentIndex + '"]');
+          if (currentSpan) {
+            currentSpan.classList.add('lx-current-highlight');
+            currentSpan.scrollIntoView({block: 'center', behavior: 'smooth'});
+          }
+        }
+
+        function nextExtraction() {
+          currentIndex = (currentIndex + 1) % extractions.length;
+          updateDisplay();
+        }
+
+        function prevExtraction() {
+          currentIndex = (currentIndex - 1 + extractions.length) % extractions.length;
+          updateDisplay();
+        }
+
+        function jumpToExtraction(index) {
+          currentIndex = parseInt(index);
+          updateDisplay();
+        }
+
+        function playPause() {
+          if (isPlaying) {
+            clearInterval(animationInterval);
+            isPlaying = false;
+          } else {
+            animationInterval = setInterval(nextExtraction, animationSpeed * 1000);
+            isPlaying = true;
+          }
+          updateDisplay();
+        }
+
+        window.playPause = playPause;
+        window.nextExtraction = nextExtraction;
+        window.prevExtraction = prevExtraction;
+        window.jumpToExtraction = jumpToExtraction;
+
+        updateDisplay();
+      })();
+    </script>
